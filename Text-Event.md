@@ -1,4 +1,3 @@
-# Text Event
 ![image](./Images/text_event_1.png)
 
 The text event is one of the most important, since it contains most of your text.
