@@ -80,7 +80,7 @@ Congratulations! You now know the basics of dialogic. There is much more to lear
 
 - [Characters and Portraits](./Characters and Portraits.md)
 
-- [Creating timelines in code]()
+- [Creating timelines in code](./Creating timelines in code.md)
 
 - [Designing your own display scene](./Dialogic nodes.md)
 

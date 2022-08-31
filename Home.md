@@ -9,8 +9,6 @@ If you need extra help you can ask questions here: [GitHub Discussions](https://
 
 This project is made possible by the support of our [Patreons](https://www.patreon.com/coppolaemilio) and Github Sponsors.
 
-
-
 ## Tutorials
 
 - [Introduction to dialogic 2](./Introduction.md)
@@ -25,7 +23,9 @@ This project is made possible by the support of our [Patreons](https://www.patre
 
 - [Dialogic nodes](./Tutorials/Dialogic nodes.md)
 
+- [Creating timelines in code](./Tutorials/Creating timelines in code.md)
 
+- [Converting data from 1.4.x](./Tutorials/Converting old data.md)
 
 # Dialogic is made by:
 
