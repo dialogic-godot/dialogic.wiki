@@ -11,21 +11,21 @@ This project is made possible by the support of our [Patreons](https://www.patre
 
 ## Tutorials
 
-- [Introduction to dialogic 2](./Introduction.md)
+- [Introduction to dialogic 2](./Introduction)
 
-- [Getting started](./Tutorials/Getting started.md)
+- [Getting started](./Tutorials/Getting_Started)
 
-- [Writing timelines as text](./Tutorials/TextTimelines.md)
+- [Writing timelines as text](./Tutorials/TextTimelines)
 
-- [Characters and Portraits](./Tutorials/Characters and portraits.md)
+- [Characters and Portraits](./Tutorials/Characters_And_Portraits)
 
-- [Custom portraits](./Tutorials/Custom portraits.md)
+- [Custom portraits](./Tutorials/Custom_Portraits)
 
-- [Dialogic nodes](./Tutorials/Dialogic nodes.md)
+- [Dialogic nodes](./Tutorials/Dialogic_Nodes)
 
-- [Creating timelines in code](./Tutorials/Creating timelines in code.md)
+- [Creating timelines in code](./Tutorials/Creating_Timelines_In_Code)
 
-- [Converting data from 1.4.x](./Tutorials/Converting old data.md)
+- [Converting data from 1.4.x](./Tutorials/Converting_Old_Data)
 
 # Dialogic is made by:
 
