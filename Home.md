@@ -1,49 +1,31 @@
-![WelcomeImage](./Images/dialogic-hero-1.3.png)
-Welcome to the help pages. Here you can find all the information available on how to use the plugin and its parts.  
+# Dialogic 2
 
-#### Attention: This wiki is being updated for the upcoming dialogic 2!
+## What is dialogic?
 
-***You can still find the old documentation in the editor or [here](https://github.com/coppolaemilio/dialogic/tree/dialogic-1/addons/dialogic/Documentation/Content).***
+The dialogic plugin allows to easily create in-game dialogs or visual novels with godot.
 
-If you need extra help you can ask questions here: [GitHub Discussions](https://github.com/coppolaemilio/dialogic/discussions) or alternatively chat about the development of Dialogic on [Emilio's Discord server](https://discord.gg/v4zhZNh)!
+To do so it consists of multiple things:
 
-This project is made possible by the support of our [Patreons](https://www.patreon.com/coppolaemilio) and Github Sponsors.
+1. An **event system** that is easy to extend (events are resources), and can load and save these events from a text format. It comes with over 20 events that can do most things you could want.
 
-## Tutorials
+2. A **visual and text** editor built-in to godot to edit timelines that contain these events.
 
-- [Introduction to dialogic 2](./Introduction)
+3. A collection of **ready-to-use custom nodes** that can display those events. You can use these to built your own designs or use one of the premade example scenes.
 
-- [Getting started](./Tutorials/Getting_Started)
+4. A **character system and editor** that allows to easily create characters with many portraits.
 
-- [Writing timelines as text](./Tutorials/TextTimelines)
+This only scratches the surface of what's possible though. Here is a small list of other things you can do:
 
-- [Characters and Portraits](./Tutorials/Characters_And_Portraits)
+- [Create events and timelines from code](Creating-Timelines-In-Code.md)
 
-- [Custom portraits](./Tutorials/Custom_Portraits)
+- Use built-in "text actions" like [speed], [pause], [signal], [portrait]
 
-- [Dialogic nodes](./Tutorials/Dialogic_Nodes)
+- Easy-to-use variables
 
-- [Creating timelines in code](./Tutorials/Creating_Timelines_In_Code)
+- Create a glossary with strings that can be hoverd to show information
 
-- [Converting data from 1.4.x](./Tutorials/Converting_Old_Data)
+- Translate dialogs in csv files
 
-# Dialogic is made by:
+- Easily create custom events and display nodes
 
-**[Emilio Coppola](https://github.com/coppolaemilio)**
-[Jowan Spooner](https://github.com/Jowan-Spooner)
-[TheBardsRc](https://github.com/thebardsrc)
-[Tim Krief](https://github.com/timkrief)
-[zaknafean](https://github.com/zaknafean)
-[ellogwen](https://github.com/ellogwen)
-[AnidemDex](https://github.com/AnidemDex)
-[Arnaud Vergnet](https://github.com/arnaudvergnet)
-And many [more](https://github.com/coppolaemilio/dialogic/graphs/contributors)!
-
-# License
-
-MIT License
-Copyright (c) 2020 Emilio Coppola
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+- Access most functionality from code e.g. `Dialogic.Portraits.change_portrait(Emilio, "happy")`, `Dialogic.Backgrounds.update_background("res://icon.png")`
