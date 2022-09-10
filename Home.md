@@ -29,3 +29,12 @@ This only scratches the surface of what's possible though. Here is a small list 
 - Easily create custom events and display nodes
 
 - Access most functionality from code e.g. `Dialogic.Portraits.change_portrait(Emilio, "happy")`, `Dialogic.Backgrounds.update_background("res://icon.png")`
+
+
+## Can I upgrade my current game made using Dialogic 1?
+
+There are several things to overcome when upgrading from Dialogic 1. First of all, Dialogic 1 is exclusively for Godot 3, while Dialogic 2 is made for Godot 4. That means that you first need to make sure that your project works in Godot 4 by making the necessary adjustments required.
+
+If you already made a lot of progress in your game, there is no reason to upgrade versions. We recommend you to stick to Godot 3 + Dialogic 1. But if you want to give it a go, thanks to @thebardsrc, there is a Dialogic 1 to Dialogic 2 converter available.
+
+You can read more about it here: [Converting old data](./tutorials/Converting_Old_data.md)
