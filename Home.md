@@ -1,3 +1,5 @@
+# Dialogic 2 - 📚 Documentation
+
 ## What is dialogic?
 
 The dialogic plugin allows to easily create in-game dialogs or visual novels with godot.
