@@ -16,7 +16,7 @@ To do so it consists of multiple things:
 
 This only scratches the surface of what's possible though. Here is a small list of other things you can do:
 
-- [Create events and timelines from code](https://github.com/coppolaemilio/dialogic/wiki/Creating-Timelines-In-Code)
+- [Create events and timelines from code](/coppolaemilio/dialogic/wiki/Creating-Timelines-In-Code)
 
 - Use built-in "text actions" like [speed], [pause], [signal], [portrait]
 
@@ -37,4 +37,4 @@ There are several things to overcome when upgrading from Dialogic 1. First of al
 
 If you already made a lot of progress in your game, there is no reason to upgrade versions. We recommend you to stick to Godot 3 + Dialogic 1. But if you want to give it a go, thanks to @thebardsrc, there is a Dialogic 1 to Dialogic 2 converter available.
 
-You can read more about it here: [Converting old data](./tutorials/Converting_Old_Data)
+You can read more about it here: [Converting old data](/coppolaemilio/dialogic/wiki/Converting_Old_Data)
