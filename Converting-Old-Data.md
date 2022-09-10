@@ -1,5 +1,3 @@
-# Converting old data
-
 The way timelines, characters, variables and settings are created and saved is very different in dialogic 2 compared to the 1.4.x version. 
 
 There is a converter tool though, that allows to at least convert most of the data.
