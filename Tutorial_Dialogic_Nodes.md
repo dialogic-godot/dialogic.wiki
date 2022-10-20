@@ -10,13 +10,13 @@ Many events have nodes that you need if you want them to actually affect the gam
 
 - **Character event:** PortraitPosition, PortraitHolder
 
-- **Choice event:** ChoiceButton, ChoiseSound
+- **Choice event:** ChoiceButton, ChoiceSound
 
 - **Background event:** Background
 
 - **Text Input event:** TextInput
 
-- **Theme event:** Theme
+- **Style event:** Style
 
 - **Sound event:** SoundPlayer
 
@@ -41,8 +41,8 @@ Some dialogic nodes require a somewhat special setup. For example the TpyingSoun
 
 ## Examples
 
-You can find and use the example scenes in `addons/dialogic/Example Assets/Display Scenes`. Just drag and drop them into your game or instance them at runtime.
+You can find and use the example scenes in `addons/dialogic/Example Assets/Example-Scenes`. Just drag and drop them into your game or instance them at runtime.
 
 ## Testing
 
-By default, the `Play Timeline` button uses the `DefaultDialogNode.tscn` scene. You can specify a different scene to be used in the `Dialogic Settings > General`.
+By default, the `Play Timeline` button uses the `DialogicDefaultScene.tscn` scene. You can specify a different scene to be used in the `Dialogic Settings > General`.
