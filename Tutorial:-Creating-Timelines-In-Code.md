@@ -41,3 +41,5 @@ Of course the timeline created here doesn't contain events yet. To add events, y
   timeline._events = events
   Dialogic.start_timeline(timeline)
   ```
+  In this case you have to follow the syntax explained in [this tutorial](./Tutorial:-Timeline-Text-Syntax).
+
