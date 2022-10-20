@@ -15,8 +15,11 @@ Many events have more parts then the core event script though.
   You can create your own Subsystem(s) to give new functionality to dialogic.*
 
 - **Dialogic nodes:**
-  *Many events have [dialogic nodes](./Dialogic nodes.md). These can be placed in any scene and will be affected by the event execution. 
+  *Many events have [dialogic nodes](./Tutorial_Dialogic_Nodes.md). These can be placed in any scene and will be affected by the event execution. 
   You can create your own dialogic nodes for your event.*
+
+- **Settings Editors:** 
+   *Many events also have settings. Although it is a bit more work, you can create a settings editor and even settings in the character editor for your custom event.*
 
 If possible all these parts should be in one single folder.
 
@@ -76,7 +79,7 @@ Now it's time to work on the actual content of your event. Usually these are the
    ```
 
 2. **Event execution:**
-   *Now code the behaviour you want using the settings defined above. You can access the dialogic autoload with either `Dialogic` or `dialogic` it's the same. You can access subsystems with `Dialogic.SubystemName.method()`. If you use subsystems that are not defined by other events, check if they exists with Dialogic.has_subsystem("SubsystemName").
+   *Now code the behaviour you want using the settings defined above. You can access the dialogic autoload with either `Dialogic` or `dialogic` it's the same. You can access subsystems with `Dialogic.SubystemName.method()`. If you use subsystems that are defined by other events, check if they exists with Dialogic.has_subsystem("SubsystemName").
    Call the finish() method if you want to continue with the next event.*
    
    ```gdscript
@@ -114,7 +117,7 @@ Now it's time to work on the actual content of your event. Usually these are the
    
    - add_body_line_break()
    
-   *If you want to know more about these methods, read their documentation. All of the dialogic events are built this way, so just take a look at their scripts to get some inspiration on how to achieve different fields.*
+   *If you want to know more about these methods, read their documentation. All of the dialogic events are built this way, so just take a look at their scripts to get some inspiration on how to achieve different input fields.*
    
    ```gdscript
    func build_event_editor() -> void:
@@ -144,13 +147,13 @@ It is possible to implement a custom syntax though. This is what the Text, Chara
 
 ##### Implementing custom saving syntax
 
-To implment a custom saving syntax you have to override these methods:
+To implement a custom saving syntax you have to override these methods:
 
-- get_as_string_to_store() -> String
+- to_text() -> String
 
-- load_from_string_to_store(@string)
+- from_text(@string)
 
-- is_valid_event_string(@string) -> bool
+- is_valid_event(@string) -> bool
 
 You can take a look at one of the mentioned events that does this to see how it's done.
 
@@ -164,7 +167,7 @@ A subsystem is a script that is added as a child of the Dialogic autoload and ca
 
 A subsystem script can inherit DialogicSubsystem and override multiple methods for loading, saving, pausing and unpausing everything related to your system. 
 
-Usually it's a subsystem that communicates with the [dialogic nodes](./Dialogic nodes.md). This is mostly done using goups. Here is a hypothetical example:
+Usually it's a subsystem that communicates with the [dialogic nodes](./Tutorial_Dialogic_Nodes.md). This is mostly done using goups. Here is a hypothetical example:
 
 ```gdscript
 func update_my_dialogic_nodes(some_setting):
@@ -207,6 +210,6 @@ func get_required_subsystems() -> Array:
 
 - "settings" (optionally) allows to specify the path to the settings scene
 
-- "character_main" (optionally) allows to specify the path to a scene that will be added as a tab on the character main settings (this is how typing sound and theme tab are implemented there)
+- "character_main" (optionally) allows to specify the path to a scene that will be added as a tab on the character main settings (this is how typing sound and style tab are implemented there)
 
 
