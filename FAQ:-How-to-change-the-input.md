@@ -1,4 +1,6 @@
 # How to change the input?
+TODO:Update for 2.x!
+
 
 Dialogic uses a godot `Input Action` for the so called `"action key"`. You can create a new `Input Action` in the `Project Settings` under `Input Map`. Then you can select the action key in the dialogic settings. 
 
