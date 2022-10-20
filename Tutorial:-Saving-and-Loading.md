@@ -8,7 +8,7 @@ You can get the current state of dialogic with `Dialogic.get_full_state()` and l
 
 ## Built-in saving
 
-The saving subystem allows to save and load easily, including creating a screen-shot and saving to multiple slots. 
+The saving subsystem allows to save and load easily, including creating a screen-shot and saving to multiple slots. 
 
 Here are the relevant methods:
 
