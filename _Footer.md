@@ -1,1 +1,2 @@
-Go back [🏠 Home](/coppolaemilio/dialogic/wiki)
+Go back [🏠 Home](/coppolaemilio/dialogic/wiki).
+Is something out of date, wrong, missing? Let us know by [creating an issue](https://github.com/coppolaemilio/dialogic/issues/new/choose) or writing us on [discord](https://discord.gg/2hHQzkf2pX).
