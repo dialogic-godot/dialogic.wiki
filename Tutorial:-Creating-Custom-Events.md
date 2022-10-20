@@ -15,7 +15,7 @@ Many events have more parts then the core event script though.
   You can create your own Subsystem(s) to give new functionality to dialogic.*
 
 - **Dialogic nodes:**
-  *Many events have [dialogic nodes](./Tutorial_Dialogic_Nodes.md). These can be placed in any scene and will be affected by the event execution. 
+  *Many events have [dialogic nodes](./Tutorial:-Dialogic-Nodes). These can be placed in any scene and will be affected by the event execution. 
   You can create your own dialogic nodes for your event.*
 
 - **Settings Editors:** 
@@ -167,7 +167,7 @@ A subsystem is a script that is added as a child of the Dialogic autoload and ca
 
 A subsystem script can inherit DialogicSubsystem and override multiple methods for loading, saving, pausing and unpausing everything related to your system. 
 
-Usually it's a subsystem that communicates with the [dialogic nodes](./Tutorial_Dialogic_Nodes.md). This is mostly done using goups. Here is a hypothetical example:
+Usually it's a subsystem that communicates with the [dialogic nodes](./Tutorial:-Dialogic-Nodes). This is mostly done using groups. Here is a hypothetical example:
 
 ```gdscript
 func update_my_dialogic_nodes(some_setting):
@@ -190,7 +190,7 @@ You should save settings in the ProjectSettings in the dialogic section:
 
 ##### Registering subsystems and custom settings
 
-To register a subsytem or custom settings page you need an event. In that event's script, override the `get_required_subsystems()` method and return an array of dictionaries like this:
+To register a subsystem or custom settings page you need an event. In that event's script, override the `get_required_subsystems()` method and return an array of dictionaries like this:
 
 ```gdscript
 func get_required_subsystems() -> Array:
