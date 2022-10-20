@@ -36,7 +36,7 @@ Once you hit `Save`, you can start adding events from the panel at the right of 
 
 *Tip: You can learn more about each event and it's settings by right-clicking on an event and selecting `Documentation`.*
 
-If you want, you can switch to the text editor by clicking on the `Text Editor` button in the toolbar. You can find out more about writing timelines in text format here: [Writing timelines in text format](./TextTimelines.md).
+If you want, you can switch to the text editor by clicking on the `Text Editor` button in the toolbar. You can find out more about writing timelines in text format here: [Writing timelines in text format](./Tutorial:-Timeline-Text-Syntax).
 
 You can test the timeline by clicking the `Play Timeline` button in the toolbar.
 
@@ -46,7 +46,7 @@ To create a new character press the `Add Character` button on the toolbar.
 
 As for timelines, you need to select the place to save to and a name. 
 
-*Important: This name (without .dtl) is what will be saved whenever you use that character in a timeline and what you will have to write when referencing the character (e.g. `Emilio: This is a text event.`, if the file is named Emilio.md). So make sure to give it a good name. You can change the name thad will be actually displayed in game as the `display_name` property.*
+*Important: This name (without .dch) is what will be saved whenever you use that character in a timeline and what you will have to write when referencing the character (e.g. `Emilio: This is a text event.`, if the file is named Emilio.dch). So make sure to give it a good name. You can change the name that will actually be displayed in game as the `display_name` property.*
 
 Once your character is created, you will see the character editor. This editor has 4 main sections:
 
@@ -58,7 +58,7 @@ Once your character is created, you will see the character editor. This editor h
 
 - Portrait settings
 
-You can learn more about portraits, custom portraits and the character settings in this tutorial: *[Characters & Portraits](./Characters and Portraits.md)*
+You can learn more about portraits, custom portraits and the character settings in this tutorial: *[Characters & Portraits](./Docs:-Characters-and-Portraits)*
 
 ## 5. Adding the dialog to your game
 
@@ -69,19 +69,19 @@ There are two things to do here:
 1. **Add a dialogic display scene:**
    You can add one of the example display scenes from `res://dialogic/addons/Example Assets/Example Scenes`. The default one used when using the `Play Timeline` button is the `DefaultDialogNode.tscn`.
    
-   Alternatively, you can create your very own display design. Learn more about this [here](./Dialogic nodes.md).
+   Alternatively, you can create your very own display design. Learn more about this [here](./Tutorial:-Dialogic-nodes).
 
 2. **Start a timeline:**
-   IIf you have display nodes setup, you then can call `Dialogic.start_timeline(@path)` from anywhere in your game. @path needs to be the string path to your timeline or the already loaded timeline resource.
+   If you have display nodes setup, you then can call `Dialogic.start_timeline(@path)` from anywhere in your game. @path needs to be the string path to your timeline or the already loaded timeline resource.
 
 Congratulations! You now know the basics of dialogic. There is much more to learn though. Here is a list of tutorials you might want to explore next:
 
-- [Writing timelines in text format](./TextTimelines.md)
+- [Writing timelines in text format](./Tutorial:-Timeline-Text-Syntax)
 
-- [Characters and Portraits](./Characters and Portraits.md)
+- [Characters and Portraits](./Docs:-Characters-and-Portraits)
 
-- [Creating timelines in code](./Creating timelines in code.md)
+- [Creating timelines in code](./Tutorial:-Creating-timelines-in-code)
 
-- [Designing your own display scene](./Dialogic nodes.md)
+- [Designing your own display scene](./Tutorial:-Dialogic-nodes)
 
-- [Creating custom events]()
+- [Creating custom events](./Tutorial:-Creating-Custom-Events)
