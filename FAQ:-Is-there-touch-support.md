@@ -1,3 +1,5 @@
+TODO: update for 2.x
+
 # Is there touch/tap support?
 
 **How can I allow touch/tap to advance the dialog?**
