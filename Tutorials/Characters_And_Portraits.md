@@ -31,7 +31,12 @@ The character resource has a number of settings:
 
 **<u>*Additional settings*</u>**
 
-Some events add custom settings to characters. This includes the tpying sound & sound moods for the Text event and the theme for the Theme event. 
+Some events add custom settings to characters. 
+
+- **Sound Moods**:
+  *A sound mood is a folder of sounds and a random one is played for each letter this characters says. You can have different sound moods on different portraits.*
+- **Character Style:**
+  *If you set a custom style, it will be used (shown and all other styles hidden) whenever this character is speaking.*
 
 ## Portrait list
 
@@ -51,11 +56,11 @@ You can
 
 By default a portrait uses the `DefaultPortrait.tscn` scene, which allows you to select an image in the `Portrait settings section > Image`.
 
-You can select a custom portrait scene under `Portrait settings section > Scene`. Custom portrait scenes allow you to do all sorts of things including animated portraits. Learn more about how to create a custom portraithere: [Custom portraits](./Custom portraits.md)
+You can select a custom portrait scene under `Portrait settings section > Scene`. Custom portrait scenes allow you to do all sorts of things including animated portraits. Learn more about how to create a custom portrait here: [Custom portraits](./Custom portraits.md)
 
 ## Preview
 
-The preview shows the selected portrait (or nothing, if you don't have a portrait). You can switch between a `Full view` that will size the character so it's visible, and a `Real size` view that shows the character scaled as it will be in the game.  
+The preview shows the selected portrait (or nothing, if you don't have a portrait). You can switch between a `Full view` that will size the character so it's fully visible, and a `Real size` view that shows the character scaled as it will be in the game.  
 
 ## Portrait settings
 
