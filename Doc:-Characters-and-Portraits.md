@@ -56,7 +56,7 @@ You can
 
 By default a portrait uses the `DefaultPortrait.tscn` scene, which allows you to select an image in the `Portrait settings section > Image`.
 
-You can select a custom portrait scene under `Portrait settings section > Scene`. Custom portrait scenes allow you to do all sorts of things including animated portraits. Learn more about how to create a custom portrait here: [Custom portraits](./Custom_portraits.md)
+You can select a custom portrait scene under `Portrait settings section > Scene`. Custom portrait scenes allow you to do all sorts of things including animated portraits. Learn more about how to create a custom portrait here: [Custom portraits](./Tutorial:-Custom-portraits)
 
 ## Preview
 
