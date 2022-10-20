@@ -1,3 +1,5 @@
+TODO: Update for 2.x!
+
 # Enable/start dialog?
 
 **How can I make my dialogue show up in game?**
