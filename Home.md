@@ -1,4 +1,5 @@
 # Dialogic 2 - 📚 Documentation
+***This documentation is for the 2.x version of dialogic. This version is currently in alpha state so there will be breaking changes before the final release. So procede with care!***
 
 ## What is dialogic?
 
