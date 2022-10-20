@@ -59,7 +59,7 @@ Jowan (exited): Hello and welcome to[portrait=confused]...[pause=0.5] Wait? What
 Join Emilio (happy) 1
 Emilio: Well, this is is the example timeline.
 
-Jowan: I tought this was a cool new feature?
+Jowan: I thought this was a cool new feature?
 
 Emilio: Nah, sorry.
 
@@ -68,7 +68,7 @@ Jowan (sad): It's okay.
 # Some choices jump back to this
 [label name="WhatAbout"]
 
-Jowan (default): So what shoud this example be about?
+Jowan (default): So what should this example be about?
 - How to bake cookies
     Emilio (confused): Wait that hasn't to do with dialogic?!
     [jump label="WhatAbout"]
