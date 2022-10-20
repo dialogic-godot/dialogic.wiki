@@ -1,3 +1,5 @@
+TODO: Update for 2.x!
+
 # Can I use C# with Dialogic?
 
 Yes, but it's experimental at the present time. If you want to try it out, and you find issues with the implementation, please let us know.
