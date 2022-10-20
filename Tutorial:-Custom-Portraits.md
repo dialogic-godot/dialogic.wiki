@@ -12,7 +12,7 @@ Oftentimes you want something more complex than a simple image:
 
 To achieve these, you will have to create a custom portrait scene.
 
-One scene can be used for one or multiple portraits. If a scene is used for multiple portraits, then switching between them will not reinstance the scene and only call `_update_portrait(@portrait_name)` on that scene (see more below). This allows you to even animate from one portrait to the next.
+One scene can be used for one or multiple portraits. If a scene is used for multiple portraits, then switching between them will not re-instance the scene and only call `_update_portrait(@portrait_name)` on that scene (see more below). This allows you to even animate from one portrait to the next.
 
 ## Requirements
 
@@ -41,7 +41,7 @@ You can customize the behaviour by adding a script to the root node and adding s
   *The Character event Join/Update mode allow to specify some extra information in the shortcode. If they do, this method will be called. This can be very useful to enable certain things. For example your character could have different modes or items.*
 
 - **_should_do_portrait_update(@character, @portrait_name):**
-  *Rarely needed, but if overridden this will be checked, if the portrait change is performed to a portrait with the same scene. If you return false, then this insance will be deleted and a new instance will be made. If not implemented this defaults to true, meaning this instance will be used for the portrait update too.*
+  *Rarely needed, but if overridden this will be checked, if the portrait change is performed to a portrait with the same scene. If you return false, then this instance will be deleted and a new instance will be made. If not implemented this defaults to true, meaning this instance will be used for the portrait update too.*
 
 ## Examples
 
