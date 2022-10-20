@@ -1,3 +1,5 @@
+TODO: Update for 2.x!
+
 # Show portraits?
 
 **Portraits not showing in game?**
