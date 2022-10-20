@@ -1,0 +1,1 @@
+***ATTENTION: Dialogic 2.x (and this wiki) is currently in alpha state! Proceed with care. Information might be out of date, features might not work yet, bugs are (somewhat) expected!***
