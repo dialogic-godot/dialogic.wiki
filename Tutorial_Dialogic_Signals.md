@@ -1,3 +1,5 @@
+TODO: Update for 2.x! 
+
 # How do I use signals with Dialogic?
 
 ## Emit Signal event
