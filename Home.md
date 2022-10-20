@@ -17,7 +17,7 @@ To do so it consists of multiple things:
 
 This only scratches the surface of what's possible though. Here is a small list of other things you can do:
 
-- [Create events and timelines from code](/coppolaemilio/dialogic/wiki/Creating-Timelines-In-Code)
+- [Create events and timelines from code](./Tutorial_Creating_Timelines_In_Code)
 
 - Use built-in "text actions" like [speed], [pause], [signal], [portrait]
 
