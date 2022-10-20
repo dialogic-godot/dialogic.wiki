@@ -2,11 +2,11 @@
 
 Oftentimes you want something more complex than a simple image:
 
-- a animated image (e.g. AnimatedSprite)
+- an animated image (e.g. AnimatedSprite)
 
 - a rigged and animated character
 
-- a character a single body but many faces
+- a character with a single body but many face-variations
 
 - ...
 
@@ -37,8 +37,8 @@ You can customize the behaviour by adding a script to the root node and adding s
 - **_get_covered_rect() -> Rect2:** 
   *This is used for previewing the portrait in `Full View` mode. It's pretty much impossible to know the size of your portrait. If you implement this and return a rect2 that covers your portrait (relative to the root nodes position), this preview mode will work as well.*
 
-- **__set_extra_data(@data_string):**
-  *The Character event Join/Update mode allow to specify some extra information in the shortcode. If they do, this method will be called. This can be very useful to enabled certain things. For example your character could have different modes or items.*
+- **_set_extra_data(@data_string):**
+  *The Character event Join/Update mode allow to specify some extra information in the shortcode. If they do, this method will be called. This can be very useful to enable certain things. For example your character could have different modes or items.*
 
 - **_should_do_portrait_update(@character, @portrait_name):**
   *Rarely needed, but if overridden this will be checked, if the portrait change is performed to a portrait with the same scene. If you return false, then this insance will be deleted and a new instance will be made. If not implemented this defaults to true, meaning this instance will be used for the portrait update too.*
@@ -46,3 +46,5 @@ You can customize the behaviour by adding a script to the root node and adding s
 ## Examples
 
 Besides the DefaultPortrait scene (in addons/dialogic/Other) there are two example scenes in `addons/dialogic/Example Assets/Portraits`, that implement some or all of these methods to achieve different effects.
+
+Take a look at them if you feel unsure how to implement a valid portrait scene!
