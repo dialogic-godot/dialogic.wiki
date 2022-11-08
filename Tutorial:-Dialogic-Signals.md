@@ -12,9 +12,26 @@ You can also listen to Dialogic using four preset signals:
 - **timeline_end** and **timeline_start** are emitted when a timeline starts and ends.
 
 You can connect signals using the editor or via code:
+
+Dialogic 1.x:
 ```gdscript
 func start_dialog():
 	var dialog = Dialogic.start("my_timeline")
 	dialog.connect("timeline_end", self, "dialog_ended")
 	add_node(dialog)
+```
+
+Dialogic 2.x:
+```gdscript
+func start_dialog():
+	var dialog = Dialogic.start("my_timeline")
+	add_node(dialog)
+	Dialogic.connect("timeline_end", _dialog_ended")
+	Dialogic.connect("signal_event", _handle_dialogic_signals) # Signals from timeline
+
+func _dialog_ended():
+	pass
+
+func _handle_dialogic_signals(argument : String):
+	pass
 ```
