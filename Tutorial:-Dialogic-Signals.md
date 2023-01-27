@@ -26,7 +26,7 @@ Dialogic 2.x:
 func start_dialog():
 	var dialog = Dialogic.start("my_timeline")
 	add_node(dialog)
-	Dialogic.connect("timeline_end", _dialog_ended)
+	Dialogic.connect("timeline_ended", _dialog_ended)
 	Dialogic.connect("signal_event", _handle_dialogic_signals) # Signals from timeline
 
 func _dialog_ended():
