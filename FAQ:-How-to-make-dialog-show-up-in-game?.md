@@ -1,15 +1,3 @@
-TODO: Update for 2.x!
+The easiest way to make the dialog appear in your game is to call `Dialogic.start("res://path/to/timeline.dtl")` in your game. This will both instance a [layout scene](../Doc:-Layouts) and start the timeline.
 
-# Enable/start dialog?
-
-**How can I make my dialogue show up in game?**
-There are two ways of doing this: you can use GDScript or the Scene Editor.
-
-Using the `Dialogic` class, you can add dialog nodes from code easily:
-
-```
-var new_dialog = Dialogic.start('Your Timeline Name Here')
-add_child(new_dialog)
-```
-
-Using the editor, you can drag and drop the scene located at `/addons/dialogic/Dialog.tscn` and set the current timeline via the Inspector.
+Alternatively you can just call `Dialogic.start_timeline("res://path_to_timeline.dtl")`. In this case no scene will be added, so you need to make sure dialogic nodes are added in another way.
