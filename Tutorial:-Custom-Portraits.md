@@ -35,13 +35,19 @@ You can customize the behaviour by adding a script to the root node and adding s
   *Different scenes might want to mirror differently (AnimationSprite.flip_h; self.scale.x = -1, etc.). Thus, you will have to implement this functionality yourself.*
 
 - **_get_covered_rect() -> Rect2:** 
-  *This is used for previewing the portrait in `Full View` mode. It's pretty much impossible to know the size of your portrait. If you implement this and return a rect2 that covers your portrait (relative to the root nodes position), this preview mode will work as well.*
+  *This is used for correctly sizing your scene, as it's pretty much impossible to know the size of your portrait. If you implement this and return a rect2 that covers your portrait (relative to the root nodes position), the portrait_containers size modes and the character editors `Full View` will work.*
 
 - **_set_extra_data(@data_string):**
-  *The Character event Join/Update mode allow to specify some extra information in the shortcode. If they do, this method will be called. This can be very useful to enable certain things. For example your character could have different modes or items.*
+  *The Character event Join/Update mode allow to specify some extra information in the text editor. If some information is given, this method will be called. This can be very useful to enable certain things. For example your character could have different modes or items.*
 
 - **_should_do_portrait_update(@character, @portrait_name):**
   *Rarely needed, but if overridden this will be checked, if the portrait change is performed to a portrait with the same scene. If you return false, then this instance will be deleted and a new instance will be made. If not implemented this defaults to true, meaning this instance will be used for the portrait update too.*
+
+
+## Export overrides
+If you add exported variables to your scenes script, you can change their values in the portrait settings in the character editor.
+This allows you to change these values for different portraits that use the same scene.
+
 
 ## Examples
 
