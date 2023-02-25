@@ -118,13 +118,13 @@ A subsystem is a script inheriting `DialogicSubsystem`. It can override that cla
 The most important methods you might want to override are `clear_game_state()` and `load_game_state()` for saving and loading and `pause()` and `resume()` for pausing. 
 If you want save-persistent data, store it in the `Dialogic.current_state_info` dictionary. 
 
-
+---
 # Custom dialogic nodes
 ## What are dialogic nodes?
 [Dialogic node](./Tutorial:-Dialogic-Nodes) are nodes that in some way execute something visibly, logically or audibly.
 They are generally managed by a subsystem and found because they are automatically added to a group. This makes sure it doesn't matter where in the scene tree they are and how many of them exist.
 
-
+---
 # Custom Settings Pages
 An extension might want to add a dialogic settings editor. This is just a UI scene.
 - settings are usually saved into the project settings in a subcategory of dialogic (e.g. `dialogic/myextension/setting`).
