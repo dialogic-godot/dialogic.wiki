@@ -78,7 +78,7 @@ Congratulations! You now know the basics of dialogic. There is much more to lear
 
 - [Writing timelines in text format](./Tutorial:-Timeline-Text-Syntax)
 
-- [Characters and Portraits](./Docs:-Characters-and-Portraits)
+- [Characters and Portraits](./Doc:-Characters-and-Portraits)
 
 - [Creating timelines in code](./Tutorial:-Creating-timelines-in-code)
 
