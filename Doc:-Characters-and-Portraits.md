@@ -66,6 +66,6 @@ The preview shows the selected portrait (or nothing, if you don't have a portrai
 
 The portrait section consists of multiple tabs with settings that allow you to edit the currently selected portrait.
 
-For portraits with no custom scene selected this includes an image to display, as well as  a scale, offset and mirror option.
+For portraits with no custom scene selected this includes an image to display, as well as  a scale, offset and mirror option. These are additive to the main scale, offset and mirror. You can choose to ignore the main character scale to work around this. 
 
-If you have a custom scene selected, you can choose to ignore the main character scale. 
+When you use a custom portrait you can override its exported variables here. 
