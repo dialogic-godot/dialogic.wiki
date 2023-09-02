@@ -1,37 +1,79 @@
-TODO: Update for 2.x! 
+![header_signals](https://github.com/coppolaemilio/dialogic/assets/42868150/ed6e46d0-c2a6-4747-b5d3-e53246590a56)
 
-# How do I use signals with Dialogic?
+Dialogic provides a lot of signals that allow you to do all kinds of things.
+If you are new to godot's signals [learn how to use them here](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html).
 
-## Emit Signal event
-You can learn more about how to use this event in its own documentation page in the Events folder.
+<details open>
+<summary>📜 Content</summary>
 
-## Other signals
-You can also listen to Dialogic using four preset signals:
+- [Signal event](#signal-event)
+- [Text signal](#text-signal)
+- [Start & End signals](#Start--End-signals)
+- [Subsystem signals](#Subsystem-signals)
+</details>
 
-- **event_end** and **event_start** are emitted for each event in your timeline
-- **timeline_end** and **timeline_start** are emitted when a timeline starts and ends.
+## Signal event
+The signal event will emit the signal `Dialogic.signal_event` and pass along the argument given in the event.
 
-You can connect signals using the editor or via code:
+![grafik](https://github.com/coppolaemilio/dialogic/assets/42868150/0053c118-dde1-4199-9875-b25e3430e429)
 
-Dialogic 1.x:
+*Here the argument is `"activate_something"`.*
+
+To react to the signal event, connect to it before starting your dialog:
 ```gdscript
-func start_dialog():
-	var dialog = Dialogic.start("my_timeline")
-	dialog.connect("timeline_end", self, "dialog_ended")
-	add_node(dialog)
+func _ready():
+     Dialogic.signal_event.connect(_on_dialogic_signal)
+
+func _on_dialogic_signal(argument:String):
+    if argument == "activate_something":
+        print("Something was activated!")
 ```
 
-Dialogic 2.x:
+## Text signal
+When using the `[signal=activate_something]` text effect, dialogic will emit the `Dialogic.text_signal` signal with the given argument.
+
+You can connect it the same way as the signal_event signal:
+```gdscript
+func _ready():
+     Dialogic.text_signal.connect(_on_dialogic_text_signal)
+
+func _on_dialogic_text_signal(argument:String):
+    if argument == "activate_something":
+        print("Something was activated!")
+```
+
+## Start & End signals
+Using the `Dialogic.timeline_ended` and `Dialogic.timeline_started` signals (both have no arguments) let's you react to dialog ending or beginning.
+
+Example:
 ```gdscript
 func start_dialog():
-	var dialog = Dialogic.start("my_timeline")
-	add_node(dialog)
-	Dialogic.connect("timeline_ended", _dialog_ended)
-	Dialogic.connect("signal_event", _handle_dialogic_signals) # Signals from timeline
+	Dialogic.timeline_ended.connect(_on_timeline_ended)
+	Dialogic.start("my_timeline")
 
-func _dialog_ended():
-	pass
-
-func _handle_dialogic_signals(argument : String):
-	pass
+func _on_timeline_ended():
+	Dialogic.timeline_ended.disconnect(_on_timeline_ended)
+	# do something else here
 ```
+
+## Subsystem signals
+Dialogic subsystems have a lot of useful signals. Here is a selection of them:
+- Dialogic.Text has
+   - signal about_to_show_text(info:Dictionary)
+   - signal text_finished(info:Dictionary)
+   - signal speaker_updated(character:DialogicCharacter)
+   - signal textbox_visibility_changed(visible:bool)
+   - signal animation_textbox_new_text
+   - signal animation_textbox_show
+   - signal animation_textbox_hide
+
+- Dialogic.Portraits has
+   - signal character_joined(info:Dictionary)
+   - signal character_left(info:Dictionary)
+   - signal character_portrait_changed(info:Dictionary)
+
+- Dialogic.VAR has
+   - signal variable_changed(info:Dictionary)
+   - signal variable_was_set(info:Dictionary) # only on set variable events
+
+And many more. If you want to react to something particular happying, take a look if the responsible subsystem maybe has a signal for that.
