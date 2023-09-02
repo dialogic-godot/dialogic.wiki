@@ -4,8 +4,12 @@
 <summary>📜 Content</summary>
 
 - [1. Installation & Activation](#1-Installation--Activation)
-- [1. Installation & Activation](#1-Installation--Activation)
+- [2. Meeting the editor](#2-Meeting-the-editor)
+- [3. Creating a timeline](#3-Creating-a-timeline)
+- [4. Creating a character](#4-Creating-a-character)
+- [5. Adding the dialog to your game](#5-Adding-the-dialog-to-your-game)
 </details>
+
 ## 1. Installation & Activation
 
 First of all, you should install dialogic. This can be done by downloading the latest [release](https://github.com/coppolaemilio/dialogic/releases) zip-file from github, extracting it and moving the addons/dialogic folder to your projects `res://addons/dialogic` (you might have to create the addongs folder). 
