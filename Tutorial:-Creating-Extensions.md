@@ -23,7 +23,7 @@ Extensions are very powerful. Actually just as powerful as dialogic built-in stu
 ## 1. Getting started
 The best way to create an extension is to use the extension creator in the dialogic settings (General). 
 
-<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/b60c4485-22ac-4861-a637-f683e785ce47" width="50%"/>
+<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/b60c4485-22ac-4861-a637-f683e785ce47" width="600"/>
 
 By clicking the `Create New Extension` button you can setup an extension folder and custom event script very quickly. Enter a name for the new module and select what you would like to add. Then click `Create`.
 
