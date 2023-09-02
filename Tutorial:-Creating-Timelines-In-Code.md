@@ -14,7 +14,7 @@ Of course the timeline created here doesn't contain events yet. To add events, y
   ```gdscript
   var events : Array = []
   var text_event = DialogicTextEvent.new()
-  text_event.text= "Hey, this was made in code!"
+  text_event.text = "Hey, this was made in code!"
   text_event.character = load("res://characters/Emilio.dch")
   events.append(text_event)
   
