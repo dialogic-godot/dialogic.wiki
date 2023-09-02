@@ -1,30 +1,33 @@
-# Custom portraits
+![header_custom_portraits](https://github.com/coppolaemilio/dialogic/assets/42868150/19fd8983-f1f6-45cb-9d98-c0598619589e)
 
-Oftentimes you want something more complex than a simple image:
+<details open>
+<summary>📜 Content</summary>
 
-- an animated image (e.g. AnimatedSprite)
+- [1. Introduction](#1.-Introduction)
+- [2. Requirements](#2.-Requirements)
+- [3. Overwriting methods](#3.-Overwriting-methods)
+- [4. Export Overrides](#4.-Export-overrides)
+- [5. Examples](#5.-Examples)
+</details>
 
-- a rigged and animated character
+## 1. Introduction
+Oftentimes you want something more complex than a simple image: an animated image (e.g. AnimatedSprite), a rigged and animated character, a character with a single body but many face-variations or something else entirely.
 
-- a character with a single body but many face-variations
-
-- ...
-
-To achieve these, you will have to create a custom portrait scene.
+To achieve these, you will have to create a **custom portrait scene**.
 
 One scene can be used for one or multiple portraits. If a scene is used for multiple portraits, then switching between them will not re-instance the scene and only call `_update_portrait(@portrait_name)` on that scene (see more below). This allows you to even animate from one portrait to the next.
 
-## Requirements
+## 2. Requirements
 
 There are not a lot of requirements for portrait scenes:
 
 - **Root needs to be Node2D or Control:**
   *The root nodes needs a position and scale property, so it must be a Node2D or Control node (or a sub-class). 
   Because the root will act as the "pivot-point" it's suggested to use a simple node like Marker2D and have all functional nodes (like sprites, animation players etc.) be children of it.*
+- **Root script extends DialogicPortrait:**
+  *The root nodes script should extend the DialogicPortrait class and overwrite some of it's methods.*
 
-And that's it. Of course, at that point, your scene will lack a lot of possible functionality. 
-
-## Possibilities
+## 3. Overwriting methods
 
 You can customize the behaviour by adding a script to the root node and adding specific methods to it. Like `_ready` or `_process` these will be called automatically by dialogic when needed and if implemented:
 
@@ -44,13 +47,17 @@ You can customize the behaviour by adding a script to the root node and adding s
   *Rarely needed, but if overridden this will be checked, if the portrait change is performed to a portrait with the same scene. If you return false, then this instance will be deleted and a new instance will be made. If not implemented this defaults to true, meaning this instance will be used for the portrait update too.*
 
 
-## Export overrides
+## 4. Export overrides
 If you add exported variables to your scenes script, you can change their values in the portrait settings in the character editor.
 This allows you to change these values for different portraits that use the same scene.
+```gdscript
+@export_file var image := ""
+@export var modulation := Color.WHITE
+```
+*Would add a Image and Modulation settings to all portraits using this scene.*
 
+## 5. Examples
 
-## Examples
-
-Besides the DefaultPortrait scene (in addons/dialogic/Other) there are two example scenes in `addons/dialogic/Example Assets/Portraits`, that implement some or all of these methods to achieve different effects.
+Besides the DefaultPortrait scene (in addons/dialogic/Other) there are some example scenes in `addons/dialogic/Example Assets/Portraits`, that implement some or all of these methods to achieve different effects.
 
 Take a look at them if you feel unsure how to implement a valid portrait scene!
