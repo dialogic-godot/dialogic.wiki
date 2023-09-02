@@ -3,11 +3,11 @@
 <details open>
 <summary>📜 Content</summary>
 
-- [1. Introduction](#1.-Introduction)
-- [2. Requirements](#2.-Requirements)
-- [3. Overwriting methods](#3.-Overwriting-methods)
-- [4. Export Overrides](#4.-Export-overrides)
-- [5. Examples](#5.-Examples)
+- [1. Introduction](#1-Introduction)
+- [2. Requirements](#2-Requirements)
+- [3. Overwriting methods](#3-Overwriting-methods)
+- [4. Export Overrides](#4-Export-overrides)
+- [5. Examples](#5-Examples)
 </details>
 
 ## 1. Introduction
