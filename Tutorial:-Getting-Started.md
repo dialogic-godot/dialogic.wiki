@@ -63,9 +63,12 @@ You can learn more about portraits, custom portraits and the character settings 
 
 The last important step is to actually have this dialog show up in your game.
 
-For that we need to happen two things: add nodes that can display our timeline and start the execution of the timeline.
-Luckily for us Dialogic provides a method that does both of those: `Dialogic.start(@timeline_name_or_path)`
-So code to start your dialog on a input might look like this:
+For that we need two things to happen: 
+- A) having nodes that can display our timeline and 
+- B) start the execution of the timeline.
+Luckily for us, Dialogic provides a method that does both of those: `Dialogic.start(@timeline_name_or_path)`
+
+*So code to start your dialog when an input is pressed could look like this:*
 ```gdscript
 func _input(event:InputEvent):
 	# check if a dialog is already running
