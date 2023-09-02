@@ -1,1 +1,0 @@
-In order to make the characters show up on the screen, you need to make them join your current scene using the Character event (Join mode). 
