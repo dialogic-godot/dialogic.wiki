@@ -32,7 +32,7 @@ You can now access the dialogic interface by clicking the new tab at the very to
 
 You will be greeted by the dialogic home screen. At the top you can see the different editor dialogic has, at the left the a sidebar that will contain recently used characters and timelines.
 
-<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/6c7926fb-d914-404b-88bc-0a35d9fd077f" width="50%"/>
+<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/6c7926fb-d914-404b-88bc-0a35d9fd077f" width="600"/>
 
 In the top right there are some helpful buttons:
 - Add Timeline
@@ -47,7 +47,7 @@ We will start by using the first one.
 To create a timeline you press the `Add Timeline`. You will need to select a folder to put the timeline in and enter a file name. Timelines will be saved as `*.dtl` files.
 
 Once you hit `Save`, you can start adding events from the panel at the right of the editor.
-<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/000cdd9a-b157-43e2-83ca-39746699f491" width="50%"/>
+<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/000cdd9a-b157-43e2-83ca-39746699f491" width="600"/>
 
 
 *Tip: You can learn more about each event and it's settings by right-clicking on an event and selecting `Documentation`.*
@@ -65,7 +65,7 @@ As for timelines, you need to select the place to save to and a name.
 ⚠️*Important: This name (without .dch) is what will be saved whenever you use that character in a timeline and what you will have to write when referencing the character (e.g. `Emilio: This is a text event.`, if the file is named Emilio.dch). So make sure to give it a good name. You can change the name that will actually be displayed in game as the `display_name` property.*
 
 Once your character is created, you will see the character editor. This editor has 4 main sections.
-<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/9365c5e8-eedd-478a-bad7-fac1278d57cb" width="50%"/>
+<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/9365c5e8-eedd-478a-bad7-fac1278d57cb" width="600"/>
 
 You can learn more about portraits, custom portraits and the character settings in this tutorial: *[Characters & Portraits](./Docs:-Characters-and-Portraits)*
 
