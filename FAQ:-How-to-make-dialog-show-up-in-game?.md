@@ -1,3 +1,0 @@
-The easiest way to make the dialog appear in your game is to call `Dialogic.start("res://path/to/timeline.dtl")` in your game. This will both instance a [layout scene](../Doc:-Layouts) and start the timeline.
-
-Alternatively you can just call `Dialogic.start_timeline("res://path_to_timeline.dtl")`. In this case no scene will be added, so you need to make sure dialogic nodes are added in another way.
