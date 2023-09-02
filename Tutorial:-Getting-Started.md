@@ -1,6 +1,12 @@
 ![header_getting_started](https://github.com/coppolaemilio/dialogic/assets/42868150/de247cf6-1689-499b-bdf9-4ec2ce9f3b03)
 
-## 1. Installation & activation
+<details open>
+<summary>📜 Content</summary>
+
+- [1. Installation & Activation](#1-Installation--Activation)
+- [1. Installation & Activation](#1-Installation--Activation)
+</details>
+## 1. Installation & Activation
 
 First of all, you should install dialogic. This can be done by downloading the latest [release](https://github.com/coppolaemilio/dialogic/releases) zip-file from github, extracting it and moving the addons/dialogic folder to your projects `res://addons/dialogic` (you might have to create the addongs folder). 
  
