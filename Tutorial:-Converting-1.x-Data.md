@@ -1,3 +1,6 @@
+## ⚠️⚠️⚠️ Both the converter as well as this tutorial are NOT up to date or tested recently. If you proceed, do it carefully!⚠️⚠️⚠️
+
+
 The way timelines, characters, variables and settings are created and saved is very different in dialogic 2 compared to the 1.4.x version. 
 
 There is a converter tool though, that allows to at least convert most of the data.
