@@ -10,7 +10,7 @@ The character editor allows to edit character resources (.dch). It has 4 section
 - [4. Portrait Settings](#4-portrait-settings)
 </details>
 
-<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/56b00845-2400-457a-b988-07bd7f907d60" width="50%"/>
+<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/56b00845-2400-457a-b988-07bd7f907d60" width="600"/>
 
 ## 1. Main Settings
 The character resource has a number of settings:
@@ -50,7 +50,7 @@ A character can have unlimited portraits, but each has to have a unique name.
 **(1)** Add a new portrait | **(2)** Add a new portrait group | **(3)** Import a folder of images as portraits
 **(4)** Rename a portrait or group *(or double-click or use F2)* | **(5)** Duplicate a portrait | **(6)** Delete a portrait or group *(or Delete key)*
 
-![image >](https://github.com/coppolaemilio/dialogic/assets/42868150/23eb8dd0-ff66-4e44-aa85-a3ec10390362)
+![image](https://github.com/coppolaemilio/dialogic/assets/42868150/23eb8dd0-ff66-4e44-aa85-a3ec10390362)
 
 *Note: Groups are not actually saved. Instead a portrait in gets the name Group/Portrait. This means empty groups will get lost when leaving the editor.*
 
