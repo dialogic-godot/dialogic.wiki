@@ -1,23 +1,33 @@
-# Creating Extensions
-
-***Sometimes dialogic is just not enough***. Whether it's an event an editor a setting or a text effect that is missing: You can add it.
+![header_creating_extensions](https://github.com/coppolaemilio/dialogic/assets/42868150/874d9948-4134-42a3-953e-bf085babd33c)
+***Sometimes dialogic is just not enough***. Whether it's an event, an editor, a setting or a text effect that is missing: You can add it.
 An extension is a folder that contains all the information about these things, so that dialogic can use it.
 Extensions are very powerful. Actually just as powerful as dialogic built-in stuff (because it works exactly the same).
 
-**Here are some things an extension can add:**
-- main editors
-- [events](#Custom-Events)
-- [subsystems](#Custom-Subsystems)
-- text effects / modifiers
-- [settings pages](#Custom-Settings-Pages)
-- character settings tabs
-- layout presets
-- [dialogic nodes](#Custom-Dialogic-Nodes)
+**Extension can add:** main editors, events, subsystems, text effects & modifiers, portrait animations, settings, character settings, layout presets and dialogic nodes.
 
-## Getting started
-The best way to create an extension is to use the extension creator in the dialogic settings (General tab). By clicking the `Create New Extension` button you can setup an extension folder and custom event script very quickly.
+<details open>
+<summary>📜 Content</summary>
 
-## The essential part: index.gd
+- [1. Getting started](#1-Getting-started)
+- [2. The index.gd file](#2-The-essential-part-indexgd)
+- [3. Custom events](#3-custom-events)
+- [4. Custom Subsystems](#4-Custom-Subsystems)
+- [5. Custom Animations](#5-custom-animations)
+- [6. Custom dialogic nodes](#6-Custom-dialogic-nodes)
+- [7. Custom Settings Pages](#7-Custom-Settings-Pages)
+
+</details>
+
+
+
+## 1. Getting started
+The best way to create an extension is to use the extension creator in the dialogic settings (General). 
+
+<img src="https://github.com/coppolaemilio/dialogic/assets/42868150/b60c4485-22ac-4861-a637-f683e785ce47" width="50%"/>
+
+By clicking the `Create New Extension` button you can setup an extension folder and custom event script very quickly. Enter a name for the new module and select what you would like to add. Then click `Create`.
+
+## 2. The essential part: index.gd
 The central piece of any extension is the `index.gd` script. It is the only thing your extension is required to have. It has to extend DialogicIndexer and can overwrite that classes methods to let dialogic know about what things to add.
 For example this code registers a custom event:
 
@@ -30,7 +40,7 @@ func _get_events() -> Array:
 
 ---
 
-# Custom events
+# 3. Custom events
 
 ## What is an event?
 A dialogic event is a script that defines a new class inheriting DialogicEvent. This script will define (a) how the event is represented in editor, (b) how it is saved and also (c) what it does during timeline execution when the event is reached.
@@ -38,7 +48,7 @@ A dialogic event is a script that defines a new class inheriting DialogicEvent. 
 Oftentimes events work together with subsystems.
 
 ## Your custom event
-The Extension creator button should allow you to get a basic event script. It has already set some values for you.
+The Extension creator allows you to get a basic event script. It already has set some values for you.
 
 These are the things you need to fill to make your event fully functional:
 #### 1. Event settings:
@@ -101,10 +111,10 @@ If you want to learn more about events, I strongly suggest looking at the built-
 
 
 ---
-# Custom Subsystems
+# 4. Custom Subsystems
 ## What is a subsystem?
-A subsystem is a script that contains useful methods for game execution. Subsystems can be accessed as Dialogic.SubsystemName.method() when running the game. They should contain all of your extensions game code.
-For example built-in subsystems include Text, Portraits, Choices, Audio, ... Their methods are used by the built-in events and can be used by your events as well. 
+A subsystem is a script that contains useful methods for game execution. Subsystems can be accessed as `Dialogic.SubsystemName.method()` when running the game. They should contain all of your extensions game code.
+For example built-in subsystems include `Text, Portraits, Choices, Audio, etc.`. Their methods are used by the built-in events and can be used by your events as well. 
 
 Additionally it's good if a subsystem manages dialogic nodes. This could be done like this:
 ```gdscript
@@ -119,14 +129,71 @@ The most important methods you might want to override are `clear_game_state()` a
 If you want save-persistent data, store it in the `Dialogic.current_state_info` dictionary. 
 
 ---
-# Custom dialogic nodes
+# 5. Custom animations
+## What is an animation
+Portrait animations are scripts extending the `DialogicAnimation` class. The easiest way to register them is to have them in a subfolder of your module and then add the following code to the `index.gd` file:
+
+```gdscript
+func _get_portrait_animations() -> Array:
+    return list_dir('Animations')
+```
+
+ 
+## Creating an animation
+Animations are little scripts inheriting the `DialogicAnimation` class, you can take a look at the default ones (they use tweens) at `dialogic/Modules/Character/DefaultAnimations`.
+
+Your animation script should look something like this (bounce_in as example):
+
+<details open>
+<summary>❗ Animation Example Bounce </summary>
+
+```gdscript
+extends DialogicAnimation
+
+func animate():
+    var tween := (node.create_tween() as Tween)
+    node.scale = Vector2()
+    node.modulate.a = 0
+    
+    tween.set_ease(Tween.EASE_IN_OUT)
+    tween.set_trans(Tween.TRANS_SINE)
+    tween.set_parallel()
+    tween.tween_property(node, 'scale', Vector2(1,1), time).set_trans(Tween.TRANS_SPRING).set_ease(Tween.EASE_OUT)
+    tween.tween_property(node, 'modulate:a', 1.0, time)
+    tween.finished.connect(emit_signal.bind('finished_once'))
+```
+</details>
+
+*It's important that you:*
+- extend the `DialogicAnimation` class and implement the animate() method
+- at some point emit the `finished_once` signal (it's called like this because animations can be repeated by dialogic)
+
+*You have the following variables given to work of:*
+  - **node** = the node to animate. This is NOT your portrait node directly, but a Node2D that holds that portrait node
+  - **time** = the amount of time the animation should take
+  - **end_position** = where to end the animation
+  - **orig_pos** = the position you started at
+
+---
+# 6. Custom dialogic nodes
 ## What are dialogic nodes?
 [Dialogic node](./Tutorial:-Dialogic-Nodes) are nodes that in some way execute something visibly, logically or audibly.
 They are generally managed by a subsystem and found because they are automatically added to a group. This makes sure it doesn't matter where in the scene tree they are and how many of them exist.
 
+DialogicNodes do not need to be added by the index.gd file!
+
 ---
-# Custom Settings Pages
-An extension might want to add a dialogic settings editor. This is just a UI scene.
-- settings are usually saved into the project settings in a subcategory of dialogic (e.g. `dialogic/myextension/setting`).
-- you can override the `refresh()` and `_about_to_close()` methods.
+# 7. Custom Settings Pages
+An extension might want to add a dialogic settings editor. This is just a UI scene that has a script inheriting `DialogicSettingsPage`.
+- overwrite some methods (just the ones that you need)
+   - _get_title()
+   - _get_priority() -> return an int that will influence the order of settings pages
+   - _refresh() -> whenever the settings are opened
+   - _about_to_close() -> whenever the settings editor closes
+   - _get_info_section() -> return a node in your scene that will be used as an info section
+- settings are usually saved either
+   - in the `project settings` in a subcategory of dialogic (e.g. `dialogic/myextension/setting`):
+      - `ProjectSettings.set_setting('dialogic/myextension/setting', some_value)`
+   - you can also save/load editor settings with `DialogicUtil.set_editor_setting('setting', value)` and DialogicUtil.get_editor_setting('setting').
+      - these are project-dependant
 - remember that all scripts in this scene must be in @tool mode.
