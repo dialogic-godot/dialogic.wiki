@@ -12,7 +12,7 @@
 
 ## 1. Installation & Activation
 
-First of all, you should install dialogic. This can be done by downloading the latest [release](https://github.com/coppolaemilio/dialogic/releases) zip-file from github, extracting it and moving the addons/dialogic folder to your projects `res://addons/dialogic` (you might have to create the addongs folder). 
+First of all, you should install dialogic. This can be done by downloading the latest [release](https://github.com/coppolaemilio/dialogic/releases) zip-file from github, extracting it and moving the addons/dialogic folder to your projects `res://addons/dialogic` (you might have to create the addons folder). 
  
 <details>
 <summary><i>🚧How to install the latest WIP version🚧</i></summary>
