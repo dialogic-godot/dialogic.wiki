@@ -67,7 +67,7 @@ As for timelines, you need to select the place to save to and a name.
 Once your character is created, you will see the character editor. This editor has 4 main sections.
 <img src="https://github.com/coppolaemilio/dialogic/assets/42868150/9365c5e8-eedd-478a-bad7-fac1278d57cb" width="600"/>
 
-You can learn more about portraits, custom portraits and the character settings in this tutorial: *[Characters & Portraits](./Docs:-Characters-and-Portraits)*
+You can learn more about portraits, custom portraits and the character settings in this tutorial: *[Characters & Portraits](./Doc:-Characters-and-Portraits)*
 
 ## 5. Adding the dialog to your game
 
